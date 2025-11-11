@@ -1,0 +1,16 @@
+{
+    "webauthnPrecheck": [
+        {
+            "id": 1,
+            "purpose": "login-access",
+            "challenge": "dGVzdC1jaGFsbGVuZ2U",
+            "allowCredentials": [
+                {
+                    "id": "Y3JlZC1pZA",
+                    "type": "public-key"
+                }
+            ]
+        }
+    ],
+    "webauthnVerify": []
+}
